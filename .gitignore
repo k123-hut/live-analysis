@@ -1,0 +1,9 @@
+*.log
+*.tmp
+*.bak
+*.bak_*
+logs/
+_prompts/
+.cleaned*.json
+Thumbs.db
+Desktop.ini
